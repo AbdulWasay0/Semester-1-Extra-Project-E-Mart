@@ -1,0 +1,25 @@
+﻿  Emart .cpp
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(125,25): warning C4129: ' ': unrecognized character escape sequence
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(254,25): warning C4129: ' ': unrecognized character escape sequence
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(259,25): warning C4129: ' ': unrecognized character escape sequence
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(264,25): warning C4129: ' ': unrecognized character escape sequence
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(269,25): warning C4129: ' ': unrecognized character escape sequence
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(273,25): warning C4129: ' ': unrecognized character escape sequence
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(277,25): warning C4129: ' ': unrecognized character escape sequence
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(281,25): warning C4129: ' ': unrecognized character escape sequence
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(286,25): warning C4129: ' ': unrecognized character escape sequence
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(60,90): warning C4101: 'Tea': unreferenced local variable
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(381,25): warning C4129: ' ': unrecognized character escape sequence
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(541,25): warning C4129: ' ': unrecognized character escape sequence
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(570,25): warning C4129: 's': unrecognized character escape sequence
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(580,25): warning C4129: 'P': unrecognized character escape sequence
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(585,25): warning C4129: ' ': unrecognized character escape sequence
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(669,25): warning C4129: ' ': unrecognized character escape sequence
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(738,25): warning C4129: ' ': unrecognized character escape sequence
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(601,23): warning C4101: 'b': unreferenced local variable
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(858,33): warning C4244: '=': conversion from '_Ty' to 'int', possible loss of data
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(858,33): warning C4244:         with
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(858,33): warning C4244:         [
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(858,33): warning C4244:             _Ty=float
+C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\Emart Extra Project\Emart .cpp(858,33): warning C4244:         ]
+  Emart Extra Project.vcxproj -> C:\.Me\.Semester 5\Coding\Visual Studio\Emart Extra Project\x64\Debug\Emart Extra Project.exe
